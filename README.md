@@ -1,16 +1,16 @@
 # QUANTUM-COMPUTING-JOURNEY
 
 
-` About this Repository `
+## About this Repository 
 Building quantum fluency from the ground up. This repository captures every mathematical derivation, circuit simulation, benchmark, and independent experiment on the path toward solving complex problems in finance and astrophysics.
 
-` My long term interests include : `
+## My long term interests include : 
 - Quantum Computing
 - Quantum Finance
 - Quantum Computing and Astrophysics
 
 
-`Learning Objectives`
+## Learning Objectives
 1. Develop strong mathematical foundations.
 2. Understand quantum mechanics and quantum information.
 3. Study quantum circuits and algorithms.
@@ -19,7 +19,7 @@ Building quantum fluency from the ground up. This repository captures every math
 6. Develop independent research and problem-solving skills.
 
 
-` Learning commitment`
+## Learning commitment
 7 hours per week , with one hour dedicated to learning each day.
 
 
@@ -38,7 +38,7 @@ Building quantum fluency from the ground up. This repository captures every math
 | **08** | Independent Research & Capstone Portfolio | Pending |
 
 
-` Guiding Principles`
+## Guiding Principles
 
 - **Understanding before implementation** — No black-box code without grasping the underlying mechanics.
 - **Mathematics before memorization** — Derive key results by hand before relying on libraries.
